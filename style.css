@@ -3,3 +3,8 @@ body{
 border-color: black;
 
 }
+img{
+    width: 200px;
+    height: auto;
+    background: transparent;
+}
