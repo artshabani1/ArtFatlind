@@ -17,8 +17,10 @@ img{
 .navbar{
     display: flex;
     gap: 25px;
+    margin: auto;
 }
 .navbar a{
    text-decoration: none;
    color: white;
 }
+
