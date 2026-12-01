@@ -1,24 +1,64 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Titan Fight Club</title>
-  <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
 
 <body>
+
     <header>
-            <img src="217d0df1-2fb8-4c73-b6ac-57c984c3275f-removebg-preview.png" alt="Titan Fight Club" width="200" height="200">
-            <p>Titan Fight Club!</p>
         <nav class="navbar">
 
-                    <a href="index.html">Home</a>
-                    <a href="about.html">About</a>
-                    <a href="contact.html">Contact</a>
-                    <a href="classes.html">Classes</a>              
-            </nav>
-                <a href="register.html">KYÇU</a>
+            <div class="logo">
+                <img src="/images/217d0df1-2fb8-4c73-b6ac-57c984c3275f-removebg-preview.png"
+                    alt="Titan Fight Club">
+            </div>
+
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <a href="classes.html">Classes</a>
+            </div>
+
+            <div class="loginbtn">
+                <a href="login.html">Login</a>
+            </div>
+
+        </nav>
     </header>
-    <img src="69945bb9-2a43-4802-826e-3160a5f763be.webp" alt="TFC" class="tfc-image">
-</body>    
+
+    <main class="hero">
+        <img
+            src="/images/bgimage.jpg"
+            alt="Titan Fight Club training"
+            class="tfc-image">
+
+        <div class="hero-content">
+            <p class="hero-eyebrow">Titan Fight Club</p>
+            <h1>Build Strength.<br>Discover Your Power.</h1>
+            <p class="hero-description">
+                Train with purpose, challenge your limits, and join a community
+                built to become stronger together.
+            </p>
+            <div class="hero-actions">
+                <a href="classes.html" class="hero-button hero-button-primary">View Classes</a>
+                <a href="contact.html" class="hero-button hero-button-secondary">Join the Club</a>
+            </div>
+        </div>
+    </main>
+
+</body>
 </html>
