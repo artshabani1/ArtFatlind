@@ -9,7 +9,7 @@ body {
     min-height: 100vh;
     background:
         linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)),
-        url("69945bb9-2a43-4802-826e-3160a5f763be.webp");
+        url("/images/bgimage.jpg");
 
     background-size: cover;
     background-position: center;
