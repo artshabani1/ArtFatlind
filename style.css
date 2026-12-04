@@ -9,7 +9,7 @@ body {
     min-height: 100vh;
     background:
         linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)),
-        url("/images/bgimage.jpg");
+        url("images/bgimage.jpg");
 
     background-size: cover;
     background-position: center;
@@ -17,7 +17,7 @@ body {
     background-attachment: fixed;
 }
 
-/* HEADER */
+
 header {
     width: 100%;
     padding: 15px 4%;
@@ -28,7 +28,7 @@ header {
     backdrop-filter: blur(6px);
 }
 
-/* NAVBAR */
+
 .navbar {
     width: 100%;
     display: flex;
@@ -37,7 +37,7 @@ header {
     gap: 20px;
 }
 
-/* LOGO */
+
 .logo {
     display: flex;
     align-items: center;
@@ -48,7 +48,7 @@ header {
     height: 100px;
 }
 
-/* NAV LINKS */
+
 .nav-links {
     display: flex;
     align-items: center;
@@ -68,7 +68,7 @@ header {
     color: #8c5b44;
 }
 
-/* LOGIN BUTTON */
+
 .loginbtn {
     padding: 10px 20px;
     border: 1px solid white;
@@ -96,7 +96,7 @@ header {
     color: white;
 }
 
-/* MAIN IMAGE */
+
 .hero {
     position: relative;
     min-height: 100vh;
